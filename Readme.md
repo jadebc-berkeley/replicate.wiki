@@ -12,3 +12,4 @@ This repository includes R scripts for a Shiny app that compares analysis object
 * Objects replicated must have the same root name (e.g., "prop.y") with a suffix for each analyst (e.g., "prop.y_A" for Analyst A and "prop.y_B" for Analyst B)
 * Objects must be the same dimensions and class. 
 * Objects must not include character strings. 
+* Objects must be available for both analysts. 
