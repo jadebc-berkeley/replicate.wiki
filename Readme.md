@@ -1,6 +1,6 @@
 This repository includes R scripts for a Shiny app that compares analysis objects created by two analysts for the purpose of replication. The three scripts in this repository can be used to launch the Shiny R app within RStudio.
 
-**How to run the Shiny App**: Open either ui.R or server.R in Rstudio. Click the green arrow button that says "Run App" in the upper right hand corner of the code console. 
+**How to run the Shiny App**: Open either ui.R or server.R in RStudio. Click the green arrow button that says "Run App" in the upper right hand corner of the code console. 
 
 **Description of scripts**
 * **simulate.R**: This script creates an example dataset that could be analyzed by two hypothetical analysts (A and B). It saves two sets of objects and intentionally includes an "error" in Analyst B's data cleaning process so that the analyses are not fully replicated. 
